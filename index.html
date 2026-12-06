@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#101511"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Rep & Rest"><title>Rep &amp; Rest | Workout Dashboard</title><link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head>
+<body><div class="shell">
+<header><div class="brand"><span class="mark" aria-hidden="true">▰</span> REP &amp; REST</div><span class="private">TRAINING LOG</span></header>
+<main>
+<section class="hero"><p class="eyebrow">PERSONAL TRAINING / WEEKLY PLAN</p><h1>Show up.<br><em>Get it done.</em></h1><p id="today-label"></p></section>
+<div class="metrics" aria-label="Workout statistics"><div><strong id="current">0</strong><span>Current streak</span></div><div><strong id="best">0</strong><span>Best streak</span></div><div><strong id="total">0</strong><span>Workouts logged</span></div></div>
+<nav aria-label="Dashboard sections"><button data-tab="workout" aria-current="page">Workout</button><button data-tab="calendar">Calendar</button></nav>
+<section id="workout"><h2 class="sr">Weekly workout</h2><div id="week" class="week" aria-label="Choose a day"></div>
+<div class="card routine"><p class="eyebrow" id="routine-kicker"></p><h2 id="routine-title"></h2><p id="routine-note"></p><button class="primary" id="start-workout">Start workout</button><p id="session-info" aria-live="polite"></p></div>
+<div class="card timer" id="timer"><div class="timer-top"><div><p class="eyebrow">BUILT-IN TIMER</p><h2 id="timer-title">Workout timer</h2></div><span id="timer-state" class="tag">READY</span></div>
+<div class="clock" id="clock" role="timer" aria-label="Time remaining">00:30</div>
+<div class="timer-buttons"><button id="timer-toggle" class="primary">Start timer</button><button id="timer-reset">Reset</button></div>
+<div class="presets"><button data-time="15">15s</button><button data-time="30">30s</button><button data-time="60">60s rest</button><button data-time="300">5 min</button><button id="custom-toggle" aria-expanded="false">Custom</button></div>
+<form id="custom-form" hidden><label>Minutes <input id="minutes" aria-label="Minutes" type="number" inputmode="numeric" min="0" max="180" value="0"></label><label>Seconds <input id="seconds" aria-label="Seconds" type="number" inputmode="numeric" min="0" max="59" value="30"></label><button type="submit">Set</button></form>
+<p id="timer-live" class="sr" aria-live="polite"></p></div>
+<div id="plan"></div>
+<div class="card finish"><h2>Done for the day?</h2><p>Log the full session when you’re finished. Use Calendar to edit past dates.</p><button id="finish-workout" class="primary">Log today’s workout</button><p id="finish-info" aria-live="polite"></p></div>
+</section>
+<section id="calendar" hidden><div class="card"><div class="cal-head"><div><p class="eyebrow">YOUR HISTORY</p><h2 id="month"></h2></div><div><button id="prev" aria-label="Previous month">‹</button><button id="next" aria-label="Next month">›</button></div></div>
+<div class="cal-grid cal-days" aria-hidden="true"><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span><span>S</span></div><div id="dates" class="cal-grid"></div>
+<p class="legend"><span class="logged-key">●</span> Completed &nbsp; <span>○</span> Scheduled &nbsp; <span>·</span> Rest</p>
+<div class="selection"><h3 id="date-label"></h3><p id="date-routine"></p><button id="log-date" class="primary"></button><p id="cal-status" aria-live="polite"></p></div></div>
+<div class="card"><h2>How your streak works</h2><p>Complete your scheduled workouts in order to build your streak. Rest days don’t break it, and an unfinished workout today won’t count as missed until tomorrow.</p><p>Your log is saved in this browser on this device. Keep using the same browser to see your history.</p><button id="export">Export workout log</button></div></section>
+</main>
+<footer>REP &amp; REST <span>ONE SESSION AT A TIME.</span></footer>
+</div></body></html>
