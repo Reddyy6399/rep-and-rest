@@ -1,5 +1,6 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#101511"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Rep & Rest"><title>Rep &amp; Rest | Workout Dashboard</title><link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#101511"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Rep & Rest"><title>Rep &amp; Rest | Workout Dashboard</title><style>:root{color-scheme:dark;--bg:#101511;--card:#191f19;--line:#343d32;--text:#f2f4ed;--muted:#b9c2b5;--accent:#d6fb74;--ink:#16200b;font:16px/1.5 system-ui,-apple-system,sans-serif}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 72% 0%,#222f1a 0,transparent 42rem),var(--bg);color:var(--text)}button,input{font:inherit}button{cursor:pointer;min-height:44px;border:1px solid var(--line);border-radius:12px;color:var(--text);background:#222a20;padding:.55rem .85rem;font-weight:650}button:hover:not(:disabled){border-color:var(--accent)}button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:3px}button:disabled{opacity:.52;cursor:not-allowed}button.primary{background:var(--accent);color:var(--ink);border-color:var(--accent);font-weight:800}.shell{width:min(100% - 2rem,48rem);margin:auto;padding-bottom:env(safe-area-inset-bottom)}header,footer{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding:1.2rem 0;gap:1rem;font-size:.8rem;font-weight:800;letter-spacing:.11em}footer{border-top:1px solid var(--line);border-bottom:0;margin-top:1.5rem}.private,footer span{color:var(--muted)}.mark{color:var(--accent);margin-right:.35rem}.hero{padding:2rem 0 1.05rem}.eyebrow{color:var(--accent);font-size:.875rem;font-weight:750;letter-spacing:.08em;margin:0 0 .25rem}.hero h1{font-size:clamp(3rem,10vw,6rem);font-weight:900;line-height:.94;letter-spacing:-.08em;margin:.35rem 0 .85rem}.hero em{font-style:normal;color:var(--accent)}p{color:var(--muted);margin:.4rem 0 .8rem}h2,h3{margin:0;line-height:1.18}h2{font-size:1.35rem}.metrics{display:grid;grid-template-columns:repeat(3,1fr);background:var(--card);border:1px solid var(--line);border-radius:18px}.metrics div{padding:.75rem .65rem;display:grid;text-align:center}.metrics div+div{border-left:1px solid var(--line)}.metrics strong{font-size:1.65rem;color:var(--accent)}.metrics span{font-size:.875rem;color:var(--muted)}nav{display:flex;gap:.5rem;margin:1rem 0}nav button{flex:1}nav [aria-current]{border-color:var(--accent);color:var(--accent)}.week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:.3rem}.week button{padding:.4rem .1rem;font-size:.875rem}.week button[aria-pressed=true]{background:var(--accent);color:var(--ink);border-color:var(--accent)}.week small{display:block;font-size:.77rem}.card{border:1px solid var(--line);border-radius:18px;background:var(--card);padding:1rem;margin-top:.8rem}.routine p:last-child:empty,.finish p:last-child:empty,.selection p:last-child:empty{display:none}.timer{scroll-margin-top:.6rem}.timer-top,.cal-head{display:flex;justify-content:space-between;align-items:center;gap:.5rem}.tag{font-size:.8rem;font-weight:800;letter-spacing:.06em;border:1px solid var(--line);border-radius:99px;padding:.2rem .55rem;color:var(--accent);flex:none}.clock{text-align:center;font-size:clamp(3.25rem,15vw,5.6rem);font-weight:850;letter-spacing:-.07em;line-height:1.2;font-variant-numeric:tabular-nums;margin:.5rem 0;color:var(--accent)}.timer-buttons,.presets,#custom-form:not([hidden]){display:flex;gap:.35rem;flex-wrap:wrap}.timer-buttons button{flex:1}.presets{margin-top:.5rem}.presets button{font-size:.875rem;padding:.35rem .55rem;flex:1}#custom-form{margin-top:.55rem;align-items:end}#custom-form label{display:grid;color:var(--muted);font-size:.875rem}input{width:5rem;color:var(--text);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:.55rem}.phase{margin-top:1rem}.phase header{padding:0 0 .5rem;letter-spacing:normal}.phase header span{color:var(--muted);text-align:right}.exercise{display:flex;align-items:center;gap:.5rem;border-bottom:1px solid var(--line);padding:.48rem 0}.exercise:last-child{border-bottom:0;padding-bottom:0}.exercise div{flex:1;min-width:0}.exercise strong{display:block}.exercise small{font-size:.875rem;color:var(--muted)}.exercise button{padding:.42rem .55rem;font-size:.875rem}.exercise .check{width:44px;flex:none}.exercise .check[aria-pressed=true]{background:var(--accent);color:var(--ink)}.cal-head div:last-child{display:flex;gap:.3rem}.cal-head button{width:44px;padding:0;font-size:1.25rem}.cal-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:.2rem;text-align:center}.cal-days{color:var(--muted);margin:.8rem 0 .3rem;font-size:.875rem}.cal-grid button{padding:.25rem .05rem;line-height:1.1;font-size:.875rem}.cal-grid button small{display:block;line-height:1.2}.cal-grid button[aria-pressed=true]{outline:2px solid var(--accent);outline-offset:-2px}.cal-grid .logged{background:#344724;color:var(--accent)}.cal-grid .today{border-color:var(--accent)}.legend{font-size:.875rem;margin-top:.6rem}.logged-key{color:var(--accent)}.selection{border-top:1px solid var(--line);padding-top:.75rem}.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(max-width:360px){.shell{width:calc(100% - 1.25rem)}.card{padding:.75rem}.exercise button{padding:.4rem .35rem}}
+.guide{scroll-margin-top:.5rem;border-color:var(--accent)}.guide-actions{display:flex;flex-wrap:wrap;gap:.4rem}.guide-actions .primary{min-width:9rem}.guide-progress{font-weight:700;color:var(--accent)}#guide-status:empty{display:none}#guide-status{color:var(--accent);margin-top:.75rem}#guide-duration-wrap:not([hidden]){display:flex;align-items:center;gap:.7rem;flex-wrap:wrap}#guide-set{font-weight:700}.exercise button{min-width:4.4rem}</style></head>
 <body><div class="shell">
 <header><div class="brand"><span class="mark" aria-hidden="true">▰</span> REP &amp; REST</div><span class="private">TRAINING LOG</span></header>
 <main>
@@ -8,20 +9,330 @@
 <nav aria-label="Dashboard sections"><button data-tab="workout" aria-current="page">Workout</button><button data-tab="calendar">Calendar</button></nav>
 <section id="workout"><h2 class="sr">Weekly workout</h2><div id="week" class="week" aria-label="Choose a day"></div>
 <div class="card routine"><p class="eyebrow" id="routine-kicker"></p><h2 id="routine-title"></h2><p id="routine-note"></p><button class="primary" id="start-workout">Start workout</button><p id="session-info" aria-live="polite"></p></div>
-<div class="card timer" id="timer"><div class="timer-top"><div><p class="eyebrow">BUILT-IN TIMER</p><h2 id="timer-title">Workout timer</h2></div><span id="timer-state" class="tag">READY</span></div>
+<div class="card guide" id="guide" hidden>
+<p id="guide-index" class="eyebrow"></p><h2 id="guide-title"></h2><p id="guide-detail"></p>
+<p id="guide-progress" class="guide-progress"></p><p id="guide-set"></p>
+<label id="guide-duration-wrap" hidden>Duration (minutes) <input id="guide-duration" type="number" min="1" max="180" step="1" inputmode="numeric" value="5"></label>
+<div id="guide-clock" class="clock" role="timer" aria-label="Exercise time remaining"></div>
+<div class="guide-actions"><button id="guide-action" class="primary">Start set timer</button><button id="guide-reset" hidden>Reset set timer</button><button id="guide-skip" hidden>Skip optional exercise</button><button id="guide-next" hidden>Next exercise</button></div>
+<p id="guide-status" role="status" aria-live="polite"></p></div>
+<div class="card timer" id="timer"><div class="timer-top"><div><p class="eyebrow">EXTRA TIMER · DOES NOT COUNT TOWARD STREAK</p><h2 id="timer-title">Workout timer</h2></div><span id="timer-state" class="tag">READY</span></div>
 <div class="clock" id="clock" role="timer" aria-label="Time remaining">00:30</div>
 <div class="timer-buttons"><button id="timer-toggle" class="primary">Start timer</button><button id="timer-reset">Reset</button></div>
 <div class="presets"><button data-time="15">15s</button><button data-time="30">30s</button><button data-time="60">60s rest</button><button data-time="300">5 min</button><button id="custom-toggle" aria-expanded="false">Custom</button></div>
 <form id="custom-form" hidden><label>Minutes <input id="minutes" aria-label="Minutes" type="number" inputmode="numeric" min="0" max="180" value="0"></label><label>Seconds <input id="seconds" aria-label="Seconds" type="number" inputmode="numeric" min="0" max="59" value="30"></label><button type="submit">Set</button></form>
 <p id="timer-live" class="sr" aria-live="polite"></p></div>
 <div id="plan"></div>
-<div class="card finish"><h2>Done for the day?</h2><p>Log the full session when you’re finished. Use Calendar to edit past dates.</p><button id="finish-workout" class="primary">Log today’s workout</button><p id="finish-info" aria-live="polite"></p></div>
 </section>
 <section id="calendar" hidden><div class="card"><div class="cal-head"><div><p class="eyebrow">YOUR HISTORY</p><h2 id="month"></h2></div><div><button id="prev" aria-label="Previous month">‹</button><button id="next" aria-label="Next month">›</button></div></div>
 <div class="cal-grid cal-days" aria-hidden="true"><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span><span>S</span></div><div id="dates" class="cal-grid"></div>
 <p class="legend"><span class="logged-key">●</span> Completed &nbsp; <span>○</span> Scheduled &nbsp; <span>·</span> Rest</p>
-<div class="selection"><h3 id="date-label"></h3><p id="date-routine"></p><button id="log-date" class="primary"></button><p id="cal-status" aria-live="polite"></p></div></div>
-<div class="card"><h2>How your streak works</h2><p>Complete your scheduled workouts in order to build your streak. Rest days don’t break it, and an unfinished workout today won’t count as missed until tomorrow.</p><p>Your log is saved in this browser on this device. Keep using the same browser to see your history.</p><button id="export">Export workout log</button></div></section>
+<div class="selection"><h3 id="date-label"></h3><p id="date-routine"></p></div></div>
+<div class="card"><h2>How your streak works</h2><p>Finish every required exercise in today’s workout to log it automatically. Optional exercises and Sunday rest don’t affect your streak. The calendar shows your history and can’t be used to add workouts.</p><p>Your log is saved in this browser on this device. Keep using the same browser to see your history.</p><button id="export">Export workout log</button></div></section>
 </main>
 <footer>REP &amp; REST <span>ONE SESSION AT A TIME.</span></footer>
-</div></body></html>
+</div><script>'use strict';
+const $ = id => document.getElementById(id);
+const names = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const warm = [
+ ['Brisk Walking','5 minutes',300], ['Arm Circles','10 forward + 10 backward'], ['Cat-Cow Pose','2 × 10 reps']
+];
+const strength = [
+ ['Masai Jumps','2 × 10 reps · optional'], ['Bodyweight Squats','2 × 12 reps'], ['Push-ups','2 × 10 reps'],
+ ['Glute Bridges','2 × 12 reps'], ['Plank','2 × 30 seconds',30], ['Wall Angels','2 × 10 reps'], ['Dead Hangs','2 × 15 seconds · optional',15]
+];
+const stretch = [
+ ['Tadasana','2 × 30 seconds',30], ['Tadasana Walk','2 × 20 seconds',20], ['Cobra Stretch','2 × 20 seconds',20],
+ ['Hip Flexor Stretch','2 × 20 seconds per side',20], ['Standing Forward Bend','2 × 20 seconds',20],
+ ['Seated Forward Bend','2 × 20 seconds',20], ["Child’s Pose",'2 × 30 seconds',30]
+];
+const full = {type:'Full routine', short:'Full', note:'All 17 exercises. Rest about 30–60 seconds between sets, or longer if needed. Masai jumps and dead hangs are optional.', phases:[
+ ['Warm-up','5:45–5:55 AM',warm],['Strengthening','5:55–6:20 AM',strength],['Stretching','6:20–6:40 AM',stretch]
+]};
+const light = {type:'Light workout',short:'Light',note:'Warm-up, jogging and stretching. No gym equipment needed.',phases:[
+ ['Warm-up','',warm],['Jogging','',[['Jogging','Set your own duration']]],['Stretching','',stretch]
+]};
+const easy = {type:'Easy movement',short:'Easy',note:'Walking and gentle stretching.',phases:[
+ ['Walking','',[['Walking','Set your own duration']]],['Gentle stretching','',[
+ ['Tadasana','Gentle stretch'],['Cat-Cow Pose','Gentle movement'],["Child’s Pose",'Gentle stretch']
+ ]]
+]};
+const rest = {type:'Rest day',short:'Rest',note:'Complete rest or an optional light walk. No workout to log.',phases:[
+ ['Optional movement','',[['Light Walking','Set your own duration']]]]};
+const plans = [rest,light,full,full,light,full,easy];
+const key = d => [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-');
+const parse = s => new Date(...s.split('-').map((x,i)=>Number(x)-(i===1?1:0)),12);
+const step = (d,n) => new Date(d.getFullYear(),d.getMonth(),d.getDate()+n,12);
+const today = () => parse(key(new Date()));
+const dateText = (d,options) => d.toLocaleDateString(undefined,options);
+const regular = d => d.getDay() !== 0;
+const STORE = 'rep-rest.v1.';
+const get = (k,fallback) => {try{return JSON.parse(localStorage.getItem(STORE+k))??fallback;}catch{return fallback;}};
+const save = (k,v) => {try{localStorage.setItem(STORE+k,JSON.stringify(v));return true;}catch{return false;}};
+let logs = get('logs',{});
+let day = today().getDay(), selected = today(), month = new Date(selected.getFullYear(),selected.getMonth(),1,12);
+let timer = get('timer',{seconds:30,remaining:30000,end:0,done:false,label:'Workout timer'});
+let audio, wake, requestingWake = false;
+function stats(now, entries){
+ const dates = Object.keys(entries).filter(k=>/^\d{4}-\d{2}-\d{2}$/.test(k)&&k<=key(now)&&regular(parse(k))&&entries[k]).sort();
+ let best=0, run=0, prev;
+ for(const k of dates){
+   const d=parse(k); let before=step(d,-1);
+   if(!regular(before))before=step(before,-1);
+   run=prev===key(before)?run+1:1; best=Math.max(best,run); prev=k;
+ }
+ let current=0, d=now;
+ if(!regular(d)||!entries[key(d)])d=step(d,-1);
+ while(dates.length&&key(d)>=dates[0]){
+   if(regular(d)){if(!entries[key(d)])break;current++;}
+   d=step(d,-1);
+ }
+ return {current,best,total:dates.length};
+}
+function renderStats(){
+ const info=stats(today(),logs);
+ for(const k of ['current','best','total']) $(k).textContent=info[k];
+ $('today-label').textContent=dateText(today(),{weekday:'long',month:'short',day:'numeric'})+' · '+plans[today().getDay()].type;
+}
+function renderWorkout(){
+ const p=plans[day], realDay=day===today().getDay();
+ $('week').replaceChildren(...[1,2,3,4,5,6,0].map(n=>{
+   const btn=document.createElement('button');btn.type='button';btn.setAttribute('aria-pressed',n===day);
+   btn.setAttribute('aria-label',names[n]+': '+plans[n].type);
+   btn.textContent=names[n].slice(0,3);
+   const small=document.createElement('small');small.textContent=plans[n].short;btn.append(small);
+   btn.onclick=()=>{day=n;renderWorkout();};return btn;
+ }));
+ $('routine-kicker').textContent=names[day].toUpperCase()+(realDay?' / TODAY':' / WEEKLY PLAN');
+ $('routine-title').textContent=p.type;
+ $('routine-note').textContent=p.note;
+ $('start-workout').hidden=!realDay;
+ $('start-workout').textContent=regular(today())?(guideIsToday()?'Resume workout':'Start workout'):'Open optional walk';
+ const rows=guideRows(), required=rows.filter(x=>!x.optional);
+ $('session-info').textContent=!realDay?'Select today to start a session.':logs[key(today())]?'Today’s workout is logged.':required.length?'Complete all '+required.length+' required exercises to log your workout automatically.':'Rest doesn’t break your streak.';
+ renderGuide();
+ $('plan').replaceChildren(...p.phases.map(([title,time,rows],i)=>{
+   const el=document.createElement('section');el.className='card phase';
+   const header=document.createElement('header'), h=document.createElement('h2'), span=document.createElement('span');
+   h.textContent=title;span.textContent=time;header.append(h,span);el.append(header);
+   rows.forEach(([name,label,duration],j)=>{
+     const id=i+'-'+j, row=document.createElement('div'), copy=document.createElement('div'), strong=document.createElement('strong'), small=document.createElement('small');
+     row.className='exercise';strong.textContent=name;small.textContent=label;copy.append(strong,small);row.append(copy);
+     if(realDay){
+       const ex=guideRows().find(x=>x.id===id), participating=guideIsToday(), complete=participating&&guideDone(ex), skipped=participating&&guideSkipped(ex);
+       const btn=document.createElement('button');
+       btn.textContent=complete?'Done':skipped?'Skipped':participating&&guide.selected===id?'In progress':'Open';
+       btn.setAttribute('aria-label','Open '+name+(complete?', completed':skipped?', skipped':''));
+       btn.onclick=()=>openGuide(id);row.append(btn);
+     }
+     el.append(row);
+   });return el;
+ }));
+}
+function renderCal(){
+ $('month').textContent=dateText(month,{month:'long',year:'numeric'});
+ const offset=(month.getDay()+6)%7, count=new Date(month.getFullYear(),month.getMonth()+1,0).getDate(), nodes=[];
+ for(let j=0;j<offset;j++)nodes.push(document.createElement('span'));
+ for(let n=1;n<=count;n++){
+   const d=new Date(month.getFullYear(),month.getMonth(),n,12), k=key(d), logged=!!logs[k], btn=document.createElement('button'), mark=document.createElement('small');
+   btn.textContent=n;mark.textContent=logged?'●':regular(d)?'○':'·';mark.setAttribute('aria-hidden','true');btn.append(mark);
+   if(logged)btn.classList.add('logged');if(k===key(today()))btn.classList.add('today');
+   btn.setAttribute('aria-pressed',k===key(selected));btn.setAttribute('aria-label',dateText(d,{weekday:'long',month:'long',day:'numeric'})+', '+(logged?'completed':regular(d)?'scheduled':'rest'));
+   btn.onclick=()=>{selected=d;renderCal();$('dates').querySelector('[aria-pressed=true]')?.focus({preventScroll:true});};nodes.push(btn);
+ }
+ $('dates').replaceChildren(...nodes);
+ $('date-label').textContent=dateText(selected,{weekday:'long',month:'short',day:'numeric'});
+ const done=!!logs[key(selected)], future=key(selected)>key(today());
+ $('date-routine').textContent=plans[selected.getDay()].type+(done?' · Completed':future?' · Upcoming':'');
+}
+function alignMonth(){month=new Date(selected.getFullYear(),selected.getMonth(),1,12);}
+['prev','next'].forEach((id,i)=>$(id).onclick=()=>{
+ month=new Date(month.getFullYear(),month.getMonth()+(i?1:-1),1,12);
+ selected=key(month).slice(0,7)===key(today()).slice(0,7)?today():new Date(month);
+ renderCal();
+});
+$('export').onclick=()=>{
+ const csv=['Date,Routine',...Object.keys(logs).sort().map(k=>k+','+plans[parse(k).getDay()].type)].join('\n');
+ const url=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));
+ const a=document.createElement('a');a.href=url;a.download='rep-and-rest-log.csv';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),2000);
+};
+document.querySelectorAll('[data-tab]').forEach(tab=>tab.onclick=()=>{
+ document.querySelectorAll('[data-tab]').forEach(n=>n.removeAttribute('aria-current'));
+ tab.setAttribute('aria-current','page');
+ $('workout').hidden=tab.dataset.tab!=='workout';$('calendar').hidden=tab.dataset.tab!=='calendar';
+ if(!$('calendar').hidden)renderCal();
+});
+function showTimer(){ $('timer').scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'}); }
+$('start-workout').onclick=()=>openGuide(guideIsToday()?guide.selected:null);
+function unlockAudio(){
+ try{audio ||= new (window.AudioContext||window.webkitAudioContext)();if(audio.state==='suspended')audio.resume().catch(()=>{});}catch{}
+}
+function chime(){
+ try{
+  if(audio?.state==='running'){
+   [0,.15,.3].forEach((offset,i)=>{const tone=audio.createOscillator(), gain=audio.createGain(), t=audio.currentTime+offset;
+    tone.frequency.value=660+i*110;gain.gain.value=.11;tone.connect(gain);gain.connect(audio.destination);tone.start(t);tone.stop(t+.12);});
+  }
+  navigator.vibrate?.([100,80,100]);
+ }catch{}
+}
+async function holdScreen(){
+ if(wake||requestingWake||(!timer.end&&!guideRunning())||document.hidden||!navigator.wakeLock)return;
+ requestingWake=true;
+ try{const lock=await navigator.wakeLock.request('screen');if(!timer.end&&!guideRunning()){await lock.release();return;}wake=lock;lock.addEventListener('release',()=>{if(wake===lock)wake=null;});}catch{}finally{requestingWake=false;}
+}
+function releaseScreen(){if(wake){const lock=wake;wake=null;lock.release().catch(()=>{});}}
+function remaining(){return timer.end?Math.max(0,timer.end-Date.now()):timer.remaining;}
+function fmt(s){
+ const hours=Math.floor(s/3600), mins=Math.floor(s%3600/60), secs=s%60, pad=x=>String(x).padStart(2,'0');
+ return (hours?pad(hours)+':':'')+pad(mins)+':'+pad(secs);
+}
+function drawTimer(alert=true){
+ const ms=remaining();
+ if(timer.end&&!ms){
+  timer.end=0;timer.remaining=0;timer.done=true;save('timer',timer);if(!guideRunning())releaseScreen();
+  if(alert){$('timer-live').textContent='Time is up for '+timer.label+'.';chime();}
+ }
+ const seconds=Math.ceil(ms/1000), reading=fmt(seconds);
+ if($('clock').textContent!==reading)$('clock').textContent=reading;
+ $('timer-title').textContent=timer.label;
+ const paused=!timer.end&&!timer.done&&timer.remaining<timer.seconds*1000;
+ $('timer-state').textContent=timer.end?'RUNNING':timer.done?'TIME’S UP':paused?'PAUSED':'READY';
+ $('timer-toggle').textContent=timer.end?'Pause':timer.done?'Start again':paused?'Resume':'Start timer';
+}
+function setTimer(s,label){
+ timer={seconds:s,remaining:s*1000,end:0,done:false,label};if(!guideRunning())releaseScreen();save('timer',timer);$('timer-live').textContent='';drawTimer();
+}
+function startTimer(){
+ unlockAudio();timer.remaining=timer.remaining||timer.seconds*1000;timer.end=Date.now()+timer.remaining;timer.done=false;save('timer',timer);holdScreen();drawTimer();
+}
+$('timer-toggle').onclick=()=>{
+ if(timer.end){timer.remaining=remaining();timer.end=0;timer.done=!timer.remaining;if(!guideRunning())releaseScreen();save('timer',timer);drawTimer();}
+ else startTimer();
+};
+$('timer-reset').onclick=()=>setTimer(timer.seconds,timer.label);
+document.querySelectorAll('[data-time]').forEach(b=>b.onclick=()=>setTimer(Number(b.dataset.time),Number(b.dataset.time)===60?'Rest between sets':'Workout timer'));
+function openCustom(open){
+ $('custom-form').hidden=!open;$('custom-toggle').setAttribute('aria-expanded',open);
+ if(open){$('minutes').value=Math.floor(timer.seconds/60);$('seconds').value=timer.seconds%60;}
+}
+$('custom-toggle').onclick=()=>openCustom($('custom-form').hidden);
+$('custom-form').onsubmit=e=>{
+ e.preventDefault();const n=60*$('minutes').valueAsNumber+$('seconds').valueAsNumber;
+ if(Number.isInteger(n)&&n>0&&n<=10859){setTimer(n,timer.label);openCustom(false);$('timer-toggle').focus();}
+};
+const guideStore='guided-session';
+let guide=get(guideStore,null), guideMessage='';
+const listFor = n => plans[n].phases.flatMap(([phase,,rows],i)=>rows.map(([name,detail,seconds],j)=>{
+ const sets=Number(detail.match(/^(\d+) ×/)?.[1]||1);
+ const variable=detail==='Set your own duration';
+ return {id:i+'-'+j,name,detail,phase,seconds:seconds||(variable?300:0),variable,sets,parts:detail.includes('per side')?sets*2:sets,optional:detail.includes('optional')||!n};
+}));
+const guideIsToday=()=>guide?.date===key(today())&&day===today().getDay();
+const guideRows=()=>listFor(day);
+const guideRow=()=>guideRows().find(x=>x.id===guide?.selected);
+const partsDone=x=>guide?.counts?.[x.id]||0;
+const guideDone=x=>partsDone(x)>=x.parts;
+const guideSkipped=x=>!!guide?.skips?.[x.id];
+function guideSave(){return save(guideStore,guide);}
+function nextRow(rows=guideRows(), current=guideRow()){
+ const i=current?rows.indexOf(rows.find(x=>x.id===current.id)):-1;
+ return [...rows.slice(i+1),...rows.slice(0,i+1)].find(x=>!guideDone(x)&&!guideSkipped(x));
+}
+function openGuide(id){
+ if(day!==today().getDay())return;
+ if(!guideIsToday()) guide={date:key(today()),selected:null,counts:{},skips:{},clock:null,durations:{}};
+ if(id&&guide.clock?.id!==id){guide.clock=null;if(!timer.end)releaseScreen();}
+ guide.selected=id||nextRow()?.id||guide.selected||guideRows()[0]?.id;
+ guideMessage='';guideSave();renderWorkout();
+ $('guide').scrollIntoView({block:'start',behavior:'smooth'});
+ if(!$('guide-action').disabled)$('guide-action').focus({preventScroll:true});
+}
+function logGuidedIfFinished(){
+ const required=guideRows().filter(x=>!x.optional), dayKey=key(today());
+ if(!guideIsToday()||!regular(today())||!required.length||!required.every(guideDone))return;
+ const latest=get('logs',logs);
+ if(latest[dayKey]){logs=latest;return;}
+ logs={...latest,[dayKey]:{type:plans[day].type,method:'guided'}};
+ const saved=save('logs',logs);
+ guideMessage=saved?'Workout complete. Your calendar and streak updated automatically.':'Workout complete for this session. Browser storage is unavailable, so it may not persist.';
+ renderStats();renderCal();
+}
+function recordPart(row){
+ if(!guideIsToday()||!row||guideDone(row)||guideSkipped(row))return;
+ guide.counts[row.id]=partsDone(row)+1;guide.clock=null;
+ if(!timer.end)releaseScreen();
+ guideMessage=guideDone(row)?row.name+' complete.':'Set recorded.';
+ guideSave();logGuidedIfFinished();renderWorkout();
+}
+function renderGuide(){
+ const panel=$('guide'), row=guideIsToday()?guideRow():null;
+ panel.hidden=!row;if(!row)return;
+ const rows=guideRows(), required=rows.filter(x=>!x.optional), done=required.filter(guideDone).length;
+ const completed=guideDone(row), skipped=guideSkipped(row);
+ $('guide-index').textContent=row.phase+' · Exercise '+(rows.findIndex(x=>x.id===row.id)+1)+' of '+rows.length;
+ $('guide-title').textContent=row.name;
+ $('guide-detail').textContent=row.detail;
+ $('guide-progress').textContent=required.length?done+' of '+required.length+' required exercises complete':'Optional recovery · no streak credit needed';
+ $('guide-status').textContent=guideMessage|| (logs[key(today())]?'Today’s workout is already logged.':'');
+ const i=partsDone(row);
+ $('guide-set').textContent=completed?'Exercise complete':skipped?'Optional exercise skipped':row.parts>row.sets?'Set '+(Math.floor(i/2)+1)+' of '+row.sets+' · '+(i%2===0?'left side':'right side'):row.sets>1?'Set '+(i+1)+' of '+row.sets:'1 set';
+ $('guide-clock').hidden=!row.seconds||completed||skipped;
+ $('guide-duration-wrap').hidden=!row.variable||completed||skipped||!!guide.clock;
+ if(row.variable) $('guide-duration').value=guide.durations[row.id]||String(row.seconds/60);
+ $('guide-action').disabled=completed||skipped;
+ $('guide-reset').hidden=!row.seconds||!guide.clock;
+ $('guide-skip').hidden=!row.optional||completed||skipped;
+ $('guide-next').hidden=!(completed||skipped)||!nextRow(rows,row);
+ updateGuideClock();
+}
+function guideRunning(){
+ return guide?.date===key(today())&&!!guide.clock?.end;
+}
+function updateGuideClock(){
+ const row=guideIsToday()?guideRow():null;
+ if(!row)return;
+ const c=guide.clock?.id===row.id?guide.clock:null;
+ const ms=c?(c.end?Math.max(0,c.end-Date.now()):c.remaining):(guide.durations[row.id]?Number(guide.durations[row.id])*60000:row.seconds*1000);
+ const s=fmt(Math.ceil(ms/1000));
+ if($('guide-clock').textContent!==s)$('guide-clock').textContent=s;
+ $('guide-action').textContent=guideDone(row)?'Completed':guideSkipped(row)?'Skipped':!row.seconds?'Finish set':c?.end?'Pause timer':c?'Resume timer':'Start set timer';
+}
+function tickGuide(alert=true){
+ const c=guide?.clock;
+ if(c?.end&&c.end<=Date.now()){
+   const row=listFor(today().getDay()).find(x=>x.id===c.id);
+   const previousDay=day;day=today().getDay();
+   if(guide.date===key(today())&&row&&partsDone(row)===c.part){
+    if(alert)chime();
+    recordPart(row);
+   }else{guide.clock=null;guideSave();if(!timer.end)releaseScreen();}
+   if(previousDay!==day){day=previousDay;renderWorkout();}
+ }
+ updateGuideClock();
+}
+$('guide-action').onclick=()=>{
+ const row=guideRow();if(!guideIsToday()||!row||guideDone(row)||guideSkipped(row))return;
+ if(!row.seconds){recordPart(row);return;}
+ const prev=guide.clock;
+ if(prev?.end){
+  if(prev.end<=Date.now()){tickGuide();return;}
+  prev.remaining=prev.end-Date.now();prev.end=0;if(!timer.end)releaseScreen();
+ }else{
+  const mins=$('guide-duration').valueAsNumber;
+  if(row.variable&&(!Number.isFinite(mins)||mins<1||mins>180)){ $('guide-status').textContent='Choose a duration from 1 to 180 minutes.';return;}
+  if(row.variable)guide.durations[row.id]=String(mins);
+  const ms=prev?.remaining||(row.variable?mins*60000:row.seconds*1000);
+  unlockAudio();guide.clock={id:row.id,part:partsDone(row),remaining:ms,end:Date.now()+ms};holdScreen();
+ }
+ guideSave();renderGuide();
+};
+$('guide-reset').onclick=()=>{if(!guideIsToday())return;guide.clock=null;if(!timer.end)releaseScreen();guideSave();renderGuide();};
+$('guide-skip').onclick=()=>{const row=guideRow();if(!guideIsToday()||!row?.optional)return;guide.skips[row.id]=true;guide.clock=null;if(!timer.end)releaseScreen();guideMessage=row.name+' skipped.';guideSave();renderWorkout();};
+$('guide-next').onclick=()=>{const row=nextRow();if(row)openGuide(row.id);};
+
+document.addEventListener('visibilitychange',()=>{if(!document.hidden){tickGuide();drawTimer();holdScreen();}});
+let lastDay=key(today());
+setInterval(()=>{tickGuide();drawTimer();const k=key(today());if(k!==lastDay){lastDay=k;day=today().getDay();selected=today();alignMonth();renderStats();renderWorkout();renderCal();}},200);
+renderStats();renderWorkout();renderCal();tickGuide(false);drawTimer(false);
+</script></body></html>
