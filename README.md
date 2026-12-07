@@ -14,7 +14,7 @@ A phone-friendly workout dashboard with a built-in timer, checklists, a workout 
 
 ## Use the dashboard
 
-Tap **Start workout** on a scheduled day to start the warm-up timer. Use the presets or a custom timer as needed. Tap **Log today’s workout** when done. Calendar also lets you add or remove a past entry.
+Tap **Start workout** on a scheduled day to start the warm-up timer. Use the presets or a custom timer as needed. The streaks automatically calculated and marked done. You can just view your streakk and monitor the progress
 
 Your log is stored locally in the browser. Nothing in the log is posted to GitHub. This GitHub Pages URL starts with an empty log because it is separate from the private ChatGPT Site and other browsers. Don’t upload personal workout exports to the public repository.
 
